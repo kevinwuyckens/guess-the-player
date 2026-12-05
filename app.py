@@ -48,6 +48,7 @@ def get_losing_message(message):
 
 
 st.title("Player Guessing Game")
+title_col, counter_col = st.columns([5, 1])
 
 # ---------- Menu screen ----------
 if "game" not in st.session_state:
@@ -62,6 +63,10 @@ if "game" not in st.session_state:
 
 # ---------- Game screen ----------
 else:
+    counter_col.metric(
+        "Guesses",
+        f"{st.session_state.current_guess} / {main.TOTAL_NUMBER_OF_ATTEMPTS}",
+    )
     all_stats = st.session_state.current_stats
     number_stats = [(stat, rating) for stat, rating in all_stats if not isinstance(rating, str)]
     text_hints = [(stat, rating) for stat, rating in all_stats if isinstance(rating, str)]
