@@ -338,12 +338,12 @@ def main_logic(user_input, selected_player, current_stats, remaining_stats, curr
             # hints to add after x number of guesses
             if current_number_of_stats == 10:
                 current_stats.append(('position', selected_player.position))
-        
+
             elif current_number_of_stats == 12:
-                current_stats.append(('nationality', selected_player.nationality))
+                current_stats.append(('league', selected_player.league))
         
             elif current_number_of_stats == 14:
-                current_stats.append(('league', selected_player.league))
+                current_stats.append(('nationality', selected_player.nationality))
         
             elif current_number_of_stats == 16:
                 current_stats.append(('club', selected_player.club))
