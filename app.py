@@ -47,8 +47,8 @@ def get_losing_message(message):
         st.rerun()
 
 
-st.title("Player Guessing Game")
-title_col, counter_col = st.columns([5, 1])
+title_col, counter_col = st.columns([5, 1], vertical_alignment="center")
+title_col.title("Player Guessing Game")
 
 # ---------- Menu screen ----------
 if "game" not in st.session_state:
